@@ -27,8 +27,12 @@ La arquitectura del proyecto se basa en el paradigma de arquitectura orientada a
 ## Actualización del Proyecto:
 
 En el contexto actual del proyecto MY RESTaurant, se han agregado nuevos servicios y funcionalidades para mejorar la experiencia del usuario y la eficiencia del sistema.
+
 Estos nuevos servicios se integran en la arquitectura existente como componentes adicionales, manteniendo la modularidad, independencia y escalabilidad que caracterizan a la arquitectura orientada a servicios del proyecto MY RESTaurant en Google Cloud Platform.
+
 Se creó una nueva base de datos que sirve como fuente de datos para los servicios de autenticación y de gestión de reservas (booking manager). Esta base de datos contiene información sobre los espacios disponibles para reservar y los usuarios registrados en el sistema.
 Los datos de los espacios disponibles incluyen información como la capacidad máxima, las comodidades disponibles y la disponibilidad en diferentes horarios. Estos datos son utilizados por el servicio de gestión de reservas para mostrar la disponibilidad de espacios y permitir a los usuarios realizar reservas de manera intuitiva y eficiente.
+
 Por otro lado, la información de los usuarios registrados incluye datos como el nombre, correo electrónico, contraseña y roles de acceso. Estos datos son utilizados por el servicio de autenticación para permitir a los usuarios registrarse, iniciar sesión de manera segura y acceder a funcionalidades específicas según sus roles.
+
 Esta nueva base de datos mejora la eficiencia y la escalabilidad del sistema al centralizar la información necesaria para los servicios de autenticación y de gestión de reservas, permitiendo un acceso rápido y seguro a los datos relevantes para cada funcionalidad.
