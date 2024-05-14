@@ -54,3 +54,7 @@ Las relaciones y significados compartidos entre los procesos y servicios se defi
 * Interfaz: Ofrece endpoints REST para consultar disponibilidad, realizar reservas, cancelar reservas y gestionar reservas existentes.
 * Uso: Clientes utilizan este servicio para realizar y gestionar sus reservas en el restaurante.
 * Dependencias: Depende de una base de datos para almacenar y gestionar la información de las reservas y disponibilidad de espacios.
+
+# Service realization
+
+Ver: Diseño e Implementación de SOA para My RESTaurant
