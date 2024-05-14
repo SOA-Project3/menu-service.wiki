@@ -32,3 +32,25 @@ Las relaciones y significados compartidos entre los procesos y servicios se defi
 * Backend Service - Chatbot Service: El backend se comunica con el servicio de chatbot para proporcionar una interfaz de chat a los clientes. Esta comunicación también se realiza mediante solicitudes REST, donde el backend envía mensajes del cliente al chatbot y recibe respuestas para mostrar al cliente.
 * Backend Service - Booking Manager Service: El backend se comunica con el servicio de gestión de reservas para manejar las reservas de los clientes. Esta comunicación implica la verificación de la disponibilidad de espacios, la creación y gestión de reservas, así como la modificación y cancelación de reservas existentes.
 * Backend Service - Authentication Service: El backend se comunica con el servicio de autenticación para gestionar la identificación de los usuarios. Esta comunicación implica la autenticación de usuarios registrados, la gestión de roles de usuario y la creación de nuevas cuentas de usuario.
+
+# Service Specification
+## Servicio de Recomendación de Comida Cloud Function
+* Descripción: Esta función recibe información sobre las preferencias del usuario (plato fuerte, bebida, postre) y recomienda platos del menú del restaurante que se ajusten a esas preferencias, completando la orden según las recomendaciones predeterminadas.
+* Interfaz: Utiliza un punto final REST para recibir las preferencias del usuario y devolver las recomendaciones.
+* Uso: Los clientes envían solicitudes al servicio con información sobre sus preferencias y reciben las recomendaciones correspondientes.
+* Dependencias: Requiere acceso al menú del restaurante para obtener las opciones disponibles y a las preferencias del usuario para generar las recomendaciones.
+## Integración con Google Cloud Natural Language API
+* Descripción: Implementa un chatbot que consulta al backend y utiliza Google Cloud Natural Language API para analizar el sentimiento del usuario en función de sus interacciones con el bot.
+* Interfaz: El servicio de chatbot envía solicitudes REST al backend con las consultas del usuario y recibe las respuestas del Google Cloud Natural Language API.
+* Uso: Los usuarios interactúan con el chatbot enviando mensajes, y el chatbot analiza estos mensajes utilizando Google Cloud Natural Language API para determinar el sentimiento del usuario.
+* Dependencias: Depende del backend para recibir las consultas del usuario y enviar las respuestas del Google Cloud Natural Language API.
+## Servicio de Autenticación
+* Descripción: Maneja los usuarios del restaurante, permitiendo gestionar reservas solo a clientes registrados, registrar nuevos clientes y eliminar cuentas propias. La vista de admin permite ampliar el horario disponible para reservas y ver todas las reservas del calendario y modificarlas.
+* Interfaz: Tiene endpoints REST para realizar operaciones como registro, inicio de sesión, eliminación de cuentas y gestión de reservas.
+* Uso: Clientes y administradores interactúan con el servicio para gestionar sus cuentas y reservas.
+* Dependencias: Depende de una base de datos para almacenar la información de los usuarios y sus reservas.
+## Servicio de Reservas (Booking Service)
+* Descripción: Permite ver la disponibilidad de espacios antes de pedir la reservación, tomando en cuenta el número de personas, con una duración de dos horas por reserva. Permite gestionar reservas futuras (cancelar, cambiar de fecha, hora o número de personas) y ver reservas anteriores.
+* Interfaz: Ofrece endpoints REST para consultar disponibilidad, realizar reservas, cancelar reservas y gestionar reservas existentes.
+* Uso: Clientes utilizan este servicio para realizar y gestionar sus reservas en el restaurante.
+* Dependencias: Depende de una base de datos para almacenar y gestionar la información de las reservas y disponibilidad de espacios.
