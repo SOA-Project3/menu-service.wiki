@@ -11,6 +11,24 @@ En el contexto del proyecto My RESTaurant, la arquitectura orientada a servicios
 
 # Business architecture definition
 La definición de la arquitectura empresarial se centra en establecer los procesos de comunicación que se utilizarán, el hosteo de los servicios desde Google Cloud Functions, la organización en GitHub con colaboradores y los repositorios para cada servicio. Esto influye en los procesos, servicios, información y soluciones empresariales que se construirán.
-* Procesos de Comunicación: Se establecen procesos de comunicación eficientes entre los diferentes servicios y componentes del sistema. Se utilizará el modelo de comunicación basado en solicitudes RESTful para permitir la interacción entre los servicios de forma segura y eficiente.
+* Procesos de Comunicación: Se establecen procesos de comunicación eficientes entre los diferentes servicios y componentes del sistema. Se utilizará el modelo de comunicación basado en solicitudes REST y Enterprise Service Bus para permitir la interacción entre los servicios de forma segura y eficiente.
 * Hosteo de Servicios: Los servicios del proyecto se alojarán en Google Cloud Functions. Esto permite una fácil escalabilidad y mantenimiento de los servicios, ya que Google Cloud Platform se encarga de la gestión de recursos y la escalabilidad automática según la demanda del sistema.
 * Organización en GitHub: Se utilizará GitHub como plataforma de gestión de código fuente. Se creará una organización en GitHub para el proyecto, donde se agregarán los colaboradores y se crearán repositorios individuales para cada servicio. Esto facilita la colaboración entre los miembros del equipo y la gestión del código fuente de manera organizada.
+
+# Service identification
+La lista de servicios identificados para el proyecto MY RESTaurant:
+* Frontend Service: Se encarga de manejar la interfaz de usuario del sistema de menú interactivo.
+* Backend Service: Responsable de gestionar la lógica de negocio y la base de datos del sistema.
+* Meal Recommendation Service: Ofrece recomendaciones personalizadas de comida basadas en las preferencias del usuario y otros factores.
+* Chatbot Service: Proporciona una interfaz de chat para interactuar con los clientes y responder a sus consultas.
+* Booking Manager Service: Gestiona las reservas de los clientes, permitiendo ver la disponibilidad de espacios, realizar reservaciones y gestionar reservas futuras.
+* Authentication Service: Maneja la autenticación de usuarios, permitiendo registrar nuevos usuarios, autenticar usuarios registrados y gestionar roles de usuario.
+
+# Semantic information model definition
+Las relaciones y significados compartidos entre los procesos y servicios se definen de la siguiente manera:
+
+* Frontend Service - Backend Service: La relación entre el servicio frontend y backend se basa en la comunicación RESTful. El frontend envía solicitudes al backend para obtener datos y realizar acciones, como mostrar menús, gestionar reservas y recibir recomendaciones de comida.
+* Backend Service - Meal Recommendation Service: El backend se comunica con el servicio de recomendación de comida para obtener sugerencias personalizadas para los clientes. Esta comunicación se realiza mediante solicitudes REST, donde el backend envía información sobre las preferencias del cliente y recibe recomendaciones en respuesta.
+* Backend Service - Chatbot Service: El backend se comunica con el servicio de chatbot para proporcionar una interfaz de chat a los clientes. Esta comunicación también se realiza mediante solicitudes REST, donde el backend envía mensajes del cliente al chatbot y recibe respuestas para mostrar al cliente.
+* Backend Service - Booking Manager Service: El backend se comunica con el servicio de gestión de reservas para manejar las reservas de los clientes. Esta comunicación implica la verificación de la disponibilidad de espacios, la creación y gestión de reservas, así como la modificación y cancelación de reservas existentes.
+* Backend Service - Authentication Service: El backend se comunica con el servicio de autenticación para gestionar la identificación de los usuarios. Esta comunicación implica la autenticación de usuarios registrados, la gestión de roles de usuario y la creación de nuevas cuentas de usuario.
