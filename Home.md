@@ -2,7 +2,7 @@ El proyecto MY RESTaurant tiene como objetivo principal diseñar e implementar u
 
 El proyecto se centra en la mejora de la funcionalidad y usabilidad de una aplicación de menú interactivo preexistente, desarrollada anteriormente por un equipo universitario. La implementación anterior será revisada y mejorada, y se agregarán nuevos servicios para alinearse con los principios de una arquitectura orientada a servicios (SOA). Este proyecto no solo busca mejorar la implementación existente, sino también servir como una oportunidad de aprendizaje para aplicar los principios de arquitectura orientada a servicios en un entorno de desarrollo real.
 
-# Objetivos Generales:
+## Objetivos Generales:
 
 * Mejorar la funcionalidad y usabilidad del proyecto universitario existente.
 * Aprender y aplicar los principios de arquitectura orientada a servicios en un proyecto práctico.
