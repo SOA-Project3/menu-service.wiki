@@ -14,6 +14,8 @@ El proyecto MY RESTaurant se basa en una arquitectura orientada a servicios en G
 
 - **Booking Service:** Un servicio para la gestión de reservas, que incluye la visualización de disponibilidad de servicios, un proceso de reserva intuitivo y fácil de usar, la cancelación o edición de reservas para usuarios y notificaciones de reservas realizadas.
 
+![](https://estudianteccr-my.sharepoint.com/:i:/g/personal/valesskablanco_estudiantec_cr/EXTDuwJ9-phNp9sdu6n2W4gBIktMBDLvZ0vL_f-ct5wX9A?e=Fxzsbw)
+
 ## Naturaleza Orientada a Servicios:
 
 La arquitectura del proyecto se basa en el paradigma de arquitectura orientada a servicios, lo que significa que cada funcionalidad se encapsula en servicios independientes y modulares. Esto proporciona varios beneficios clave:
