@@ -57,4 +57,4 @@ Las relaciones y significados compartidos entre los procesos y servicios se defi
 
 # Service realization
 
-Ver: Diseño e Implementación de SOA para My RESTaurant
+Ver: [Diseño e Implementación de SOA para My RESTaurant](https://github.com/SOA-Project3/RESTaurant-backend/wiki/Dise%C3%B1o-e-Implementaci%C3%B3n-de-Arquitectura)
