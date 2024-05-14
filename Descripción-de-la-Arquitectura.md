@@ -25,6 +25,11 @@ La arquitectura del proyecto se basa en el paradigma de arquitectura orientada a
 - **Escalabilidad:** Al implementar cada servicio como una Cloud Function en GCP, se garantiza una alta escalabilidad según la demanda del sistema, ya que Google Cloud Platform maneja automáticamente la asignación de recursos necesarios para cada función.
 
 ## Actualización del Proyecto:
+Para mejorar la arquitectura y la comunicación entre los servicios de autenticación y de gestión de reservas (booking manager), se implementó un Enterprise Service Bus (ESB). El ESB actúa como un intermediario entre los servicios, facilitando la comunicación, la integración de datos y la coordinación de las interacciones entre ellos.
+
+El ESB se encarga de enrutar las solicitudes de autenticación y reservas entre los servicios correspondientes, asegurando que la comunicación sea eficiente y segura. Además, el ESB puede realizar transformaciones de datos si es necesario, para que los mensajes enviados entre los servicios estén en el formato correcto.
+
+Al implementar un ESB, se logra una mayor flexibilidad y escalabilidad en la arquitectura del sistema. Los servicios de autenticación y de gestión de reservas pueden evolucionar de forma independiente, ya que el ESB proporciona una capa de abstracción que permite modificar o agregar nuevos servicios sin afectar la funcionalidad existente.
 
 En el contexto actual del proyecto MY RESTaurant, se han agregado nuevos servicios y funcionalidades para mejorar la experiencia del usuario y la eficiencia del sistema.
 
