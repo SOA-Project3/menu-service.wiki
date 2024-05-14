@@ -14,7 +14,7 @@ El proyecto MY RESTaurant se basa en una arquitectura orientada a servicios en G
 
 - **Booking Service:** Un servicio para la gestión de reservas, que incluye la visualización de disponibilidad de servicios, un proceso de reserva intuitivo y fácil de usar, la cancelación o edición de reservas para usuarios y notificaciones de reservas realizadas.
 
-![](https://estudianteccr-my.sharepoint.com/:i:/g/personal/valesskablanco_estudiantec_cr/EXTDuwJ9-phNp9sdu6n2W4gBIktMBDLvZ0vL_f-ct5wX9A?e=Fxzsbw)
+![image](https://github.com/SOA-Project3/RESTaurant-backend/assets/79022669/270c7f54-b399-491a-9ebb-bb34bf383b4f)
 
 ## Naturaleza Orientada a Servicios:
 
