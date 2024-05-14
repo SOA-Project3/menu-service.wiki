@@ -15,19 +15,24 @@ El proyecto se centra en la mejora y ampliación de una aplicación de menú int
 
 # Requisitos del Proyecto
 ## Rediseño de la Aplicación
-### Arquitectura Orientada a Servicios: La aplicación debe cumplir con los requisitos de una arquitectura orientada a servicios, incluyendo un bus de comunicación entre servicios.
-### Proceso de Rediseño: Seguir los pasos para crear una arquitectura orientada a servicios, incluyendo la creación de arquitectura de referencia, arquitectura de negocio, identificación, especificación e implementación de servicios, y ampliación de pruebas de integración existentes.
+### Arquitectura Orientada a Servicios: 
+La aplicación debe cumplir con los requisitos de una arquitectura orientada a servicios, incluyendo un bus de comunicación entre servicios.
+### Proceso de Rediseño: 
+Seguir los pasos para crear una arquitectura orientada a servicios, incluyendo la creación de arquitectura de referencia, arquitectura de negocio, identificación, especificación e implementación de servicios, y ampliación de pruebas de integración existentes.
 ## Nuevos Features
-### Servicio de Autenticación: Se debe agregar un servicio de autenticación que permita gestionar reservas únicamente a los clientes registrados, permita el registro de nuevos clientes y la eliminación de cuentas propias. También se debe permitir a los administradores ampliar el horario disponible para reservas y ver todas las reservas del calendario para modificarlas.
-### Acceso Público al Menú y Recomendaciones: El menú y las recomendaciones deben estar disponibles para todo público sin necesidad de registro.
-### Sistema de Reservas: Se debe poder visualizar la disponibilidad de espacios antes de realizar una reservación, teniendo en cuenta el número de personas en la reservación. La duración de la reservación debe ser de dos horas y los usuarios deben poder gestionar sus reservas futuras (cancelar, cambiar de fecha, hora o número de personas) y ver sus reservas anteriores.
+### Servicio de Autenticación: 
+Se debe agregar un servicio de autenticación que permita gestionar reservas únicamente a los clientes registrados, permita el registro de nuevos clientes y la eliminación de cuentas propias. También se debe permitir a los administradores ampliar el horario disponible para reservas y ver todas las reservas del calendario para modificarlas.
+### Acceso Público al Menú y Recomendaciones: 
+El menú y las recomendaciones deben estar disponibles para todo público sin necesidad de registro.
+### Sistema de Reservas: 
+Se debe poder visualizar la disponibilidad de espacios antes de realizar una reservación, teniendo en cuenta el número de personas en la reservación. La duración de la reservación debe ser de dos horas y los usuarios deben poder gestionar sus reservas futuras (cancelar, cambiar de fecha, hora o número de personas) y ver sus reservas anteriores.
 ### Requerimientos para el Servicio de Autenticación
-Capacidad de registro de nuevos usuarios.
-Autenticación segura de usuarios registrados.
-Restablecimiento de contraseña para usuarios olvidadizos.
-Gestión de roles de usuario para diferentes niveles de acceso.
+* Capacidad de registro de nuevos usuarios.
+* Autenticación segura de usuarios registrados.
+* Restablecimiento de contraseña para usuarios olvidadizos.
+* Gestión de roles de usuario para diferentes niveles de acceso.
 ### Requerimientos para el Sistema de Reservas
-Posibilidad de visualizar la disponibilidad de servicios.
-Proceso de reserva intuitivo y fácil de usar.
-Cancelación o edición de reserva para usuarios.
-Notificaciones de reservas realizadas.
+* Posibilidad de visualizar la disponibilidad de servicios.
+* Proceso de reserva intuitivo y fácil de usar.
+* Cancelación o edición de reserva para usuarios.
+* Notificaciones de reservas realizadas.
