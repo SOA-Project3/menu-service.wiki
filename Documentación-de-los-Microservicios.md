@@ -34,7 +34,7 @@ Este microservicio es fundamental para proporcionar recomendaciones personalizad
 
 ## Servicio de Autenticación
 
-Este microservicio proporciona funciones para el registro, inicio de sesión, obtención de usuario por ID, eliminación de usuario, restablecimiento de contraseña y actualización de contraseña.
+Este microservicio proporciona funciones para el registro, inicio de sesión, obtención de usuario por ID, eliminación de usuario, restablecimiento de contraseña y actualización de contraseña. Se utilizan JWT para autenticar y autorizar solicitudes API de manera segura. Los tokens contienen información firmada digitalmente, que garantiza la autenticidad y la integridad de los datos transmitidos, evitando accesos no autorizados.
 
 ### Endpoint: /register
 - **Descripción:** Registra un nuevo usuario en la base de datos.
@@ -98,8 +98,8 @@ Este microservicio está implementado en Node.js utilizando Express para el enru
 - **Meal Recommendation Service:** El servicio de autenticación se comunica con este servicio para validar las credenciales de inicio de sesión y obtener recomendaciones personalizadas de comidas.
 - **Booking Service:** Se comunica para eliminar las reservaciones asociadas a un usuario al eliminar su cuenta.
 
-## Microervicio de Booking Manager
-Este microservicio se encarga de gestionar las reservas en el restaurante. Proporciona funcionalidades para ver todos los horarios disponibles, horarios reservados, horarios reservados por un usuario específico, así como para realizar y cancelar reservas.
+## Microservicio de Booking Manager
+Este microservicio se encarga de gestionar las reservas en el restaurante. Proporciona funcionalidades para ver todos las sucursales disponibles, sus respectivos horarios disponibles, horarios reservados, horarios reservados por un usuario específico, así como para realizar y cancelar reservas. Se utiliza AES para proteger la información almacenada en la base de datos mediante cifrado simétrico ya que proporciona una alta seguridad al cifrar y descifrar datos mediante clave secreta.
 
 ### Funcionalidades Principales:
 * allScheduleSlots: Devuelve todos los horarios disponibles para reserva.
