@@ -1,12 +1,22 @@
 ## Frontend
-Esta función en la nube se encarga de manejar las solicitudes de los usuarios desde la interfaz de usuario de una aplicación web. Su funciones principales son mostrar el menú del restaurante y permitir a los usuarios seleccionar opciones, darle al usuario recomendaciones según su selección de menú. Permite que los usuarios consultar por disponibilidad de reservaciones, además de propocionar un espacio para mandar retroalimentación. Utiliza la biblioteca Next.js para manejar el enrutamiento y la renderización del lado del servidor, lo que proporciona una experiencia de usuario más rápida y receptiva. 
+Este microservicio en la nube se encarga de manejar las solicitudes de los usuarios desde la interfaz de usuario de una aplicación web. Su funciones principales son mostrar el menú del restaurante y permitir a los usuarios seleccionar opciones, darle al usuario recomendaciones según su selección de menú. Permite que los usuarios consultar por disponibilidad de reservaciones, además de propocionar un espacio para mandar retroalimentación. Utiliza la biblioteca Next.js para manejar el enrutamiento y la renderización del lado del servidor, lo que proporciona una experiencia de usuario más rápida y receptiva.
+Al utilizar microservicios y Minikube, el frontend se conecta directamente con los microservicios que desea utilizar y los cuales permiten solicitudes CORS desde los puertos 3000, 3001, 5555 y el 8000. 
 
-## Backend
-Esta función es el núcleo de la lógica de la aplicación. Se encargar de manejar las solicitudes del frontend, procesarlas y proporcionar respuestas
-adecuadas. Se encarga de realizar el manejo de errores y la integración de las demás funciones. Por lo que sea crea un API RESTful que proporciona la obtención de recomendaciones de menú, sugerencias de hora, envío y recuperación de retroalimentación, y acceso al menú del restaurante. La aplicación está configurada para permitir solicitudes CORS desde http://localhost:5555/, lo que facilita el desarrollo y la integración con clientes web. Con el fin de mantener un código modular y organizado, la aplicación utiliza controladores para manejar diferentes rutas y operaciones lógicas asociadas a cada una.
+## Menú
+Este microservicio se encarga de retornar las opciones de menú que el restaurante ha dispuesto para la venta. Estos se distribuyen en meals, drinks y desserts. 
+
+### Entrada:
+- req: Objeto de solicitud HTTP que contiene los parámetros de la solicitud.
+- res: Objeto de respuesta HTTP que se utilizará para enviar la respuesta al cliente.
+
+### Salida Esperada:
+Respuesta HTTP con un objeto JSON que contiene todas las opciones de comida separadas por meals, drinks y desserts.
+
+### Relación con Otras Funciones:
+Esta función es llamada por Frontend para mostrar el menú al usuario.
 
 ## Recomendación de Comida
-Esta función se encarga de gestionar las solicitudes para obtener recomendaciones personalizadas de comidas basadas en los parámetros proporcionados por el usuario. Recibe parámetros de consulta (query) a través de la URL y valida si los parámetros son válidos y corresponden a comidas disponibles en el menú.
+Este microservicio se encarga de gestionar las solicitudes para obtener recomendaciones personalizadas de comidas basadas en los parámetros proporcionados por el usuario. Recibe parámetros de consulta (query) a través de la URL y valida si los parámetros son válidos y corresponden a comidas disponibles en el menú.
 
 ### Entrada:
 - req: Objeto de solicitud HTTP que contiene los parámetros de la solicitud.
@@ -17,14 +27,14 @@ Respuesta HTTP con un objeto JSON que contiene la recomendación de comida perso
 En caso de que los parámetros no sean válidos o no se encuentren en el menú, la función devuelve un mensaje de error con el estado HTTP correspondiente.
 
 ### Relación con Otras Funciones:
-Esta función es llamada por la Backend Cloud Function para obtener información sobre la disponibilidad de horarios según la solicitud del usuario.
+Esta función es llamada por Frontend para obtener información sobre la disponibilidad de horarios según la solicitud del usuario.
 
 ### Contribución al Funcionamiento General de la Aplicación:
-Esta función es fundamental para proporcionar recomendaciones personalizadas de comidas a los usuarios, lo que mejora la experiencia del usuario al interactuar con la aplicación. Su implementación garantiza que los usuarios reciban recomendaciones precisas y relevantes basadas en sus preferencias. Además, forma parte de la arquitectura orientada a servicios al ser un servicio independiente y altamente escalable en Google Cloud Functions.
+Esta función es fundamental para proporcionar recomendaciones personalizadas de comidas a los usuarios, lo que mejora la experiencia del usuario al interactuar con la aplicación. Su implementación garantiza que los usuarios reciban recomendaciones precisas y relevantes basadas en sus preferencias. Además, forma parte de la arquitectura orientada a servicios al ser un servicio independiente en Minikube.
 
 ## Servicio de Autenticación
 
-Este servicio proporciona funciones para el registro, inicio de sesión, obtención de usuario por ID, eliminación de usuario, restablecimiento de contraseña y actualización de contraseña.
+Este microservicio proporciona funciones para el registro, inicio de sesión, obtención de usuario por ID, eliminación de usuario, restablecimiento de contraseña y actualización de contraseña.
 
 ### Endpoint: /register
 - **Descripción:** Registra un nuevo usuario en la base de datos.
@@ -81,21 +91,21 @@ Este servicio proporciona funciones para el registro, inicio de sesión, obtenci
 
 ### Implementación
 
-El servicio está implementado en Node.js utilizando Express para el enrutamiento y la lógica del servidor. Utiliza el módulo `body-parser` para analizar los cuerpos de las solicitudes JSON y `bcrypt` para el hash de contraseñas. Se comunica con una base de datos SQL Server para almacenar y recuperar información de usuario.
+Este microservicio está implementado en Node.js utilizando Express para el enrutamiento y la lógica del servidor. Utiliza el módulo `body-parser` para analizar los cuerpos de las solicitudes JSON y `bcrypt` para el hash de contraseñas. Se comunica con una base de datos SQL Server para almacenar y recuperar información de usuario.
 
 ### Relación con Otros Servicios
 
 - **Meal Recommendation Service:** El servicio de autenticación se comunica con este servicio para validar las credenciales de inicio de sesión y obtener recomendaciones personalizadas de comidas.
 - **Booking Service:** Se comunica para eliminar las reservaciones asociadas a un usuario al eliminar su cuenta.
 
-## Servicio de Booking Manager
-Este servicio se encarga de gestionar las reservas en el restaurante. Proporciona funcionalidades para ver todos los horarios disponibles, horarios reservados, horarios reservados por un usuario específico, así como para realizar y cancelar reservas.
+## Microervicio de Booking Manager
+Este microservicio se encarga de gestionar las reservas en el restaurante. Proporciona funcionalidades para ver todos los horarios disponibles, horarios reservados, horarios reservados por un usuario específico, así como para realizar y cancelar reservas.
 
 ### Funcionalidades Principales:
 * allScheduleSlots: Devuelve todos los horarios disponibles para reserva.
 * availableScheduleSlots: Devuelve los horarios disponibles para reserva.
 * bookedScheduleSlots: Devuelve los horarios que ya han sido reservados.
 * userScheduleSlots: Devuelve los horarios reservados por un usuario específico.
+
 ### Implementación:
 * Utiliza una conexión a una base de datos SQL Server para almacenar y gestionar los horarios de reserva.
-* Utiliza Google Cloud Functions para implementar la lógica de negocio y mane
