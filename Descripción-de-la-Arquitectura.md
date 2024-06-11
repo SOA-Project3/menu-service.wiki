@@ -14,7 +14,7 @@ El proyecto MY RESTaurant se basa en una arquitectura orientada a microservicios
 
 ![image](https://github.com/SOA-Project3/RESTaurant-backend/assets/79022669/270c7f54-b399-491a-9ebb-bb34bf383b4f)
 
-## Naturaleza Orientada a Servicios:
+## Naturaleza Orientada a Microservicios:
 
 La arquitectura del proyecto se basa en el paradigma de arquitectura orientada a microservicios , lo que significa que cada funcionalidad se encapsula en servicios independientes y modulares. Esto proporciona varios beneficios clave:
 
