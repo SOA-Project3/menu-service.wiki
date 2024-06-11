@@ -12,7 +12,7 @@ El proyecto MY RESTaurant se basa en una arquitectura orientada a microservicios
 
 - **Booking Microservice:** Un microservicio para la gestión de reservas, que incluye la visualización de disponibilidad de servicios, un proceso de reserva intuitivo y fácil de usar, la cancelación o edición de reservas para usuarios y notificaciones de reservas realizadas.
 
-![image](https://github.com/SOA-Project3/RESTaurant-backend/assets/79022669/270c7f54-b399-491a-9ebb-bb34bf383b4f)
+![imagen](https://github.com/SOA-Project3/menu-service/assets/85602062/1b4f704c-1790-4046-b0f8-839294eecdd0)
 
 ## Naturaleza Orientada a Microservicios:
 
