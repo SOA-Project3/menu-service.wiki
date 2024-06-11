@@ -51,6 +51,3 @@ JWT es un estándar abierto que define una forma compacta y autónoma para trans
 ## Relaciones con Otras Arquitecturas y Comunicaciones
 La arquitectura de microservicios se integra con otras arquitecturas y protocolos de comunicación mediante estándares como REST. Esto permite la interoperabilidad entre diferentes sistemas y la fácil integración de nuevos servicios en el futuro.
 
----
-
-Esta descripción proporciona una visión completa de cómo se implementan y gestionan los microservicios en el proyecto My RESTaurant, destacando las ventajas de esta arquitectura en términos de escalabilidad, flexibilidad y seguridad.
