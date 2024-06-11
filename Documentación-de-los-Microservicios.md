@@ -12,8 +12,8 @@ Este microservicio se encarga de retornar las opciones de menú que el restauran
 ### Salida Esperada:
 Respuesta HTTP con un objeto JSON que contiene todas las opciones de comida separadas por meals, drinks y desserts.
 
-### Relación con Otras Funciones:
-Esta función es llamada por Frontend para mostrar el menú al usuario.
+### Relación con Otros Microservicios:
+Este microservicio es llamado por Frontend para mostrar el menú al usuario.
 
 ## Recomendación de Comida
 Este microservicio se encarga de gestionar las solicitudes para obtener recomendaciones personalizadas de comidas basadas en los parámetros proporcionados por el usuario. Recibe parámetros de consulta (query) a través de la URL y valida si los parámetros son válidos y corresponden a comidas disponibles en el menú.
@@ -26,11 +26,11 @@ Este microservicio se encarga de gestionar las solicitudes para obtener recomend
 Respuesta HTTP con un objeto JSON que contiene la recomendación de comida personalizada basada en los parámetros proporcionados por el usuario.
 En caso de que los parámetros no sean válidos o no se encuentren en el menú, la función devuelve un mensaje de error con el estado HTTP correspondiente.
 
-### Relación con Otras Funciones:
-Esta función es llamada por Frontend para obtener información sobre la disponibilidad de horarios según la solicitud del usuario.
+### Relación con Otros Microservicios:
+Este microservicio es llamado por Frontend para obtener información sobre la disponibilidad de horarios según la solicitud del usuario.
 
 ### Contribución al Funcionamiento General de la Aplicación:
-Esta función es fundamental para proporcionar recomendaciones personalizadas de comidas a los usuarios, lo que mejora la experiencia del usuario al interactuar con la aplicación. Su implementación garantiza que los usuarios reciban recomendaciones precisas y relevantes basadas en sus preferencias. Además, forma parte de la arquitectura orientada a servicios al ser un servicio independiente en Minikube.
+Este microservicio es fundamental para proporcionar recomendaciones personalizadas de comidas a los usuarios, lo que mejora la experiencia del usuario al interactuar con la aplicación. Su implementación garantiza que los usuarios reciban recomendaciones precisas y relevantes basadas en sus preferencias. Además, forma parte de la arquitectura orientada a servicios al ser un servicio independiente en Minikube.
 
 ## Servicio de Autenticación
 
