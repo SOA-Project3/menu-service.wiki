@@ -2,7 +2,7 @@ El proyecto MY RESTaurant se basa en una arquitectura orientada a microservicios
 
 ## Componentes Principales:
 
-- **Frontend Service:** Este microservicio maneja la interfaz de usuario del sistema de menú interactivo. Se implementa utilizando Google Cloud Functions para proporcionar un servicio escalable e independiente.
+- **Frontend Service:** Este microservicio maneja la interfaz de usuario del sistema de menú interactivo. Se implementa utilizando Google Cloud Functions para proporcionar un microservicio escalable e independiente.
 
 - **Backend Service:** Encargado de gestionar la lógica de negocio y la base de datos del sistema. También se implementa como una Cloud Function para garantizar la escalabilidad y la independencia
 
