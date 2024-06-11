@@ -2,15 +2,15 @@ El proyecto MY RESTaurant se basa en una arquitectura orientada a microservicios
 
 ## Componentes Principales:
 
-- **Frontend Service:** Este microservicio maneja la interfaz de usuario del sistema de menú interactivo. Se implementa utilizando Google Cloud Functions para proporcionar un microservicio escalable e independiente.
+- **Frontend Microservice:** Este microservicio maneja la interfaz de usuario del sistema de menú interactivo. Se implementa utilizando Google Cloud Functions para proporcionar un microservicio escalable e independiente.
 
-- **Backend Service:** Encargado de gestionar la lógica de negocio y la base de datos del sistema. También se implementa como una Cloud Function para garantizar la escalabilidad y la independencia
+- **Menu Microservice:** Encargado de gestionar las opciones que se encuentren disponibles de Menú. Se encuentran separadas por meals, drinks y desserts.
 
-- **Recommendation Service:** Un microservicio independiente que utiliza Google Cloud Functions para ofrecer recomendaciones personalizadas de comida basadas en las preferencias del usuario y otros factores.
+- **Recommendation Microservice:** Un microservicio independiente que ofrece recomendaciones personalizadas de comida basadas en las preferencias del usuario y otros factores.
 
-- **Authentication Service:** Un microservicio dedicado a la autenticación de usuarios, permitiendo el registro de nuevos usuarios, autenticación segura de usuarios registrados, restablecimiento de contraseñas para usuarios olvidadizos y gestión de roles de usuario para diferentes niveles de acceso.
+- **Authentication Microservice:** Un microservicio dedicado a la autenticación de usuarios, permitiendo el registro de nuevos usuarios, autenticación segura de usuarios registrados, restablecimiento de contraseñas para usuarios olvidadizos y gestión de roles de usuario para diferentes niveles de acceso.
 
-- **Booking Service:** Un microservicio para la gestión de reservas, que incluye la visualización de disponibilidad de servicios, un proceso de reserva intuitivo y fácil de usar, la cancelación o edición de reservas para usuarios y notificaciones de reservas realizadas.
+- **Booking Microservice:** Un microservicio para la gestión de reservas, que incluye la visualización de disponibilidad de servicios, un proceso de reserva intuitivo y fácil de usar, la cancelación o edición de reservas para usuarios y notificaciones de reservas realizadas.
 
 ![image](https://github.com/SOA-Project3/RESTaurant-backend/assets/79022669/270c7f54-b399-491a-9ebb-bb34bf383b4f)
 
