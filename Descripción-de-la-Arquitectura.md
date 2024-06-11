@@ -74,12 +74,5 @@ Cuando un usuario se autentica, se emite un JWT que incluye la identidad del usu
 **Implementación en el Proyecto:**
 En el proyecto MY RESTaurant, JWT se utiliza para autenticar y autorizar solicitudes API de manera segura. Cuando un usuario inicia sesión, se emite un JWT que contiene la identidad del usuario y sus permisos. Este token se envía con cada solicitud posterior para asegurar que solo los usuarios autenticados y autorizados puedan acceder a recursos específicos del sistema, como realizar reservas o administrar cuentas.
 
-### Beneficios de la Implementación de Medidas de Seguridad
-
-- **Protección de Datos Sensibles:** El uso de AES para el cifrado de datos asegura que la información almacenada esté protegida contra accesos no autorizados.
-- **Seguridad en la Comunicación:** La utilización de JWT para la autenticación y autorización de solicitudes API garantiza que solo usuarios legítimos puedan interactuar con los servicios del sistema.
-- **Cumplimiento de Normativas:** La implementación de estas medidas de seguridad ayuda a cumplir con diversas normativas y estándares de seguridad de la información.
-
-Estas medidas de seguridad refuerzan la confianza en el sistema MY RESTaurant, asegurando que la información de los usuarios y las operaciones del restaurante estén protegidas contra posibles amenazas y accesos no autorizados.
 
 
